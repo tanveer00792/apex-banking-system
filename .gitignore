@@ -1,0 +1,23 @@
+# Compilation outputs
+bin/
+out/
+target/
+*.class
+
+# Persistent local database files (contains private customer logs and hashed PINs)
+data/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
